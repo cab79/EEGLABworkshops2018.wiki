@@ -20,7 +20,7 @@ Further information will appear here as the workshops progress:
 
 **Preparation** for this workshop: 
 1. Install Matlab and EEGLAB.
-2. Read: https://sccn.ucsd.edu/wiki/Getting_Started and email me any questions arising from this so that I know what basics to cover in the workshop.
+2. Read: https://sccn.ucsd.edu/wiki/Getting_Started and watch **Chapter 1 only** of https://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_overview.html and email me any questions arising from this so that I know what basics to cover in the workshop.
 
 **Content** of this workshop:
 1. Orientation to the workshops; questions and problems arising from the preparation steps above.
