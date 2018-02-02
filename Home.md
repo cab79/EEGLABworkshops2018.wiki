@@ -16,13 +16,19 @@ Further information will appear here as the workshops progress:
 
 # WORKSHOP 1 (16th Feb 2018)
 
-**Preparation** for this workshop: install Matlab and EEGLAB.
+**Preparation** for this workshop: 
+1. Install Matlab and EEGLAB.
+2. Read: https://sccn.ucsd.edu/wiki/Getting_Started and email me any questions arising from this so that I know what basics to cover in the workshop.
 
 **Content** of this workshop:
-1. Conversion of EEG data from various (raw) formats to EEGLAB .set files, and an opportunity to work through any problems with this process. We will start work on developing a generic script for batch conversion of a variety of formats.
-2. Introduction to preprocessing steps for EEG data and discussion of the needs of the group.
+1. Orientation to the workshops; questions and problems arising from the preparation steps above.
+2. Conversion of EEG data from various (raw) formats to EEGLAB .set files, and an opportunity to work through any problems with this process. We will start work on developing a generic script for batch conversion of a variety of formats.
+3. Introduction to preprocessing steps for EEG data and discussion of the needs of the group.
 
-**Homework**: practice data conversion, test out the batch script, record and report back any problems.
+**Homework**: 
+1. Practice data conversion using the EEGLAB GUI
+2. Test out the batch script, record and report back any problems.
+3. Reading in preparation for next workshop: 
 
 # WORKSHOP 2 (23rd Feb 2018)
 
