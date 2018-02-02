@@ -10,7 +10,7 @@ To get the most out of these workshops, you can bring a laptop and a single EEG 
 5. SASICA plugin for EEGLAB: https://github.com/dnacombo/SASICA
 
 
-If you don't have your own dataset, one is provided here, which I will use during the workshops: XXXXXXXXXXXXXXXXXX
+If you don't have your own dataset, one is provided here, which I will use during the workshops: https://drive.google.com/drive/folders/14DteCLYmquqHfPzl_XZ4kmFTn4sm0xRp?usp=sharing
 
 If you don't have a laptop you can bring, but can analyse data on a desktop PC, you can practice the analysis steps discussed between each workshop.
 
