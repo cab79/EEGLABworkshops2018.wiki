@@ -20,17 +20,17 @@ Further information will appear here as the workshops progress:
 
 **Preparation** for this workshop: 
 1. Install Matlab and EEGLAB.
-2. Read: https://sccn.ucsd.edu/wiki/Getting_Started and watch **Chapter 1 only** of https://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_overview.html and email me any questions arising from this so that I know what basics to cover in the workshop.
+2. Read: https://sccn.ucsd.edu/wiki/Getting_Started and watch **Chapter 1 only** of https://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_overview.html and email me any questions arising from this so that I know what basics to cover in the workshop. Please also email me to let me know what format of EEG data you plan to import into EEGLAB.
 
 **Content** of this workshop:
 1. Orientation to the workshops; questions and problems arising from the preparation steps above.
 2. Conversion of EEG data from various (raw) formats to EEGLAB .set files, and an opportunity to work through any problems with this process. We will start work on developing a generic script for batch conversion of a variety of formats.
-3. Introduction to preprocessing steps for EEG data and discussion of the needs of the group.
+3. Introduction to preprocessing steps for EEG data (to be covered in detail in Workshop 2) and discussion of the needs of the group.
 
 **Homework**: 
 1. Practice data conversion using the EEGLAB GUI
-2. Test out the batch script, record and report back any problems.
-3. Reading in preparation for next workshop: 
+2. Test out the batch script for data importing; record and report back any problems.
+3. Reading in preparation for next workshop: TBC
 
 # WORKSHOP 2 (23rd Feb 2018)
 
