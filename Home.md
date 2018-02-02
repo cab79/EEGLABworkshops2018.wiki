@@ -19,7 +19,7 @@ Further information will appear here as the workshops progress:
 **Preparation** for this workshop: install Matlab and EEGLAB.
 
 **Content** of this workshop:
-1. conversion of EEG data from various formats to EEGLAB .set files, and an opportunity to work through any problems with this process. We will start work on a generic script for batch conversion of a variety of formats.
+1. Conversion of EEG data from various (raw) formats to EEGLAB .set files, and an opportunity to work through any problems with this process. We will start work on developing a generic script for batch conversion of a variety of formats.
 2. Introduction to preprocessing steps for EEG data and discussion of the needs of the group.
 
 **Homework**: practice data conversion, test out the batch script, record and report back any problems.
