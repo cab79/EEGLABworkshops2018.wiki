@@ -3,8 +3,10 @@ Welcome to the EEGLABtutorials2018 wiki!
 **General introduction**: This is a hands-on workshop and does not cover the theory or philosophy of different approaches to analysing EEG. Most of the learning materials are already available online and I will direct you to these for each workshop. During the workshops we will focus on two things: (1) addressing conceptual or practical problems you are having in using EEGLAB, (2) creating batch processing scripts that are generic enough to be used for any study (with possibly a bit of tweaking).
 
 To get the most out of these workshops, you can bring a laptop and a single EEG dataset to process. You will need the following installing; please follow the instructions on the respective webpages for each:
+**Essential**
 1. Matlab (ideally version 2014a or greater) - requires a license, e.g. University institutional license. Follow the instructions from your University computing service for this.
 2. EEGLAB: https://sccn.ucsd.edu/eeglab/download.php
+**Optional**
 3. Fieldtrip: http://www.fieldtriptoolbox.org/download
 4. SPM, if you wish to learn to convert data to SPM for statistical analysis: http://www.fil.ion.ucl.ac.uk/spm/software/spm12/
 5. SASICA plugin for EEGLAB: https://github.com/dnacombo/SASICA
@@ -20,7 +22,7 @@ Further information will appear here as the workshops progress:
 
 **Preparation** for this workshop: 
 1. Install Matlab and EEGLAB.
-2. Read: https://sccn.ucsd.edu/wiki/Getting_Started and watch **Chapter 1 only** of https://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_overview.html and email me any questions arising from this so that I know what basics to cover in the workshop. Please also email me to let me know what format of EEG data you plan to import into EEGLAB.
+2. To check that EEGLAB meets your needs, first read: https://sccn.ucsd.edu/wiki/Getting_Started and watch **Chapter 1 only** of https://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_overview.html and email me any questions arising from this so that I know what basics to cover in the workshop. Please also email me to let me know what format of EEG data you plan to import into EEGLAB.
 
 **Content** of this workshop:
 1. Orientation to the workshops; questions and problems arising from the preparation steps above.
