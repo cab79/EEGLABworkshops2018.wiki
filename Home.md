@@ -1,11 +1,14 @@
 Welcome to the EEGLABtutorials2018 wiki!
 
-**General introduction**: This is a hands-on workshop and does not cover the theory or philosophy of different approaches to analysing EEG. Most of the learning materials are already available online and I will direct you to these for each workshop. During the workshops we will focus on two things: (1) addressing conceptual or practical problems you are having in using EEGLAB, (2) creating batch processing scripts that are generic enough to be used for any study (with possibly a bit of tweaking).
+# General introduction
+This is a hands-on workshop and does not cover the theory or philosophy of different approaches to analysing EEG. Most of the learning materials are already available online and I will direct you to these for each workshop. During the workshops we will focus on two things: (1) addressing conceptual or practical problems you are having in using EEGLAB, (2) creating batch processing scripts that are generic enough to be used for any study (with possibly a bit of tweaking).
 
 To get the most out of these workshops, you can bring a laptop and a single EEG dataset to process. You will need the following installing; please follow the instructions on the respective webpages for each:
+
 **Essential**
 1. Matlab (ideally version 2014a or greater) - requires a license, e.g. University institutional license. Follow the instructions from your University computing service for this.
 2. EEGLAB: https://sccn.ucsd.edu/eeglab/download.php
+
 **Optional**
 3. Fieldtrip: http://www.fieldtriptoolbox.org/download
 4. SPM, if you wish to learn to convert data to SPM for statistical analysis: http://www.fil.ion.ucl.ac.uk/spm/software/spm12/
