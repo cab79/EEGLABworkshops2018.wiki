@@ -28,7 +28,7 @@ Further information will appear here as the workshops progress:
 
 **Content** of this workshop:
 1. Orientation to the workshops; questions and problems arising from the preparation steps above.
-2. Conversion of EEG data from various (raw) formats to EEGLAB .set files, and an opportunity to work through any problems with this process. We will start work on developing a generic script for batch conversion of a variety of formats.
+2. Conversion of EEG data from various (raw) formats to EEGLAB .set files, and an opportunity to work through any problems with this process. We will make any necessary modifications to a generic script for batch conversion of a variety of formats.
 3. Introduction to preprocessing steps for EEG data (to be covered in detail in Workshop 2) and discussion of the needs of the group.
 
 **Homework**: 
