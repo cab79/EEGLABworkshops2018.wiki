@@ -24,7 +24,7 @@ Further information will appear here as the workshops progress:
 
 **Preparation** for this workshop: 
 1. Install Matlab and EEGLAB.
-2. To check that EEGLAB meets your needs, first read: https://sccn.ucsd.edu/wiki/Getting_Started and watch **Chapter 1 only** of https://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_overview.html and email me any questions arising from this so that I know what basics to cover in the workshop. Please also email me to let me know what format of EEG data you plan to import into EEGLAB.
+2. To check that EEGLAB meets your needs, first read: https://sccn.ucsd.edu/wiki/Getting_Started and watch **Chapter 1 only** of https://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_overview.html and email me any questions arising from this so that I know what basics to cover in the workshop. Please also email me to let me know what format of EEG data you plan to import into EEGLAB (only if you want me to provide that capability in a batch script).
 
 **Content** of this workshop:
 1. Orientation to the workshops; questions and problems arising from the preparation steps above.
