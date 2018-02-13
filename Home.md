@@ -34,7 +34,7 @@ Further information will appear here as the workshops progress:
 **Homework**: 
 1. Practice data conversion using the EEGLAB GUI
 2. Test out the batch script for data importing; record and report back any problems.
-3. Reading in preparation for next workshop: TBC
+3. In preparation for next workshop: Watch Chapter 2 and Chapter 4 of https://sccn.ucsd.edu/eeglab/Online_EEGLAB_Workshop/EEGLAB12_overview.html. Then, familiarise yourself with Chapters 1 to 5 of the online tutorial at https://sccn.ucsd.edu/wiki/I.Single_subject_data_processing_tutorial and write down any questions for the next workshop. The most important thing for now is to understand why certain operations are done; then implementing them is straightforward and we will go through this next week.
 
 # WORKSHOP 2 (23rd Feb 2018)
 
