@@ -18,6 +18,17 @@ If you don't have your own dataset, one is provided here, which I will use durin
 
 If you don't have a laptop you can bring, but can analyse data on a desktop PC, you can practice the analysis steps discussed between each workshop.
 
+# Workshop plan
+
+**WS1**. Orientation to the course and software; setup instructions; conversion of raw EEG data to EEGLAB format.
+
+**WS2**. Preprocessing steps in EEGLAB: from raw data up to the preparation of clean epochs (suitable for further ERP, frequency and time-frequency analysis)
+
+**WS3**. Use of further external functions/plugins: Fieldtrip for semi-automated artefact rejection, SASICA for semi-automated ICA artefact rejection, Fieldtrip for frequency analysis.
+
+**WS4**. Export of data for statistical analysis (including conversion to SPM format). Introduction to statistical analysis using Fieldtrip and SPM.
+
+
 Further information will appear here as the workshops progress:
 
 # WORKSHOP 1 (16th Feb 2018)
