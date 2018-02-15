@@ -1,7 +1,7 @@
 Welcome to the EEGLABtutorials2018 wiki!
 
 # General introduction
-This is a hands-on workshop and does not cover the theory or philosophy of different approaches to analysing EEG. Most of the learning materials are already available online and I will direct you to these for each workshop. During the workshops we will focus on two things: (1) addressing conceptual or practical problems you are having in using EEGLAB, (2) creating batch processing scripts that are generic enough to be used for any study (with a bit of tweaking).
+This is a hands-on workshop and does not cover the theory or philosophy of different approaches to analysing EEG. Most of the learning materials are already available online (e.g. https://sccn.ucsd.edu/wiki/Online_EEGLAB_Workshop) and I will direct you to these for each workshop. During the workshops we will focus on two things: (1) addressing conceptual or practical problems you are having in using EEGLAB, (2) creating batch processing scripts that are generic enough to be used for any study (with a bit of tweaking).
 
 To get the most out of these workshops, you can bring a laptop and a single EEG dataset to process. You will need the following installing; please follow the instructions on the respective webpages for each:
 ### Essential
