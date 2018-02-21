@@ -49,6 +49,21 @@ Further information will appear here as the workshops progress:
 
 # WORKSHOP 2 (23rd Feb 2018)
 
+**Preparation** for this workshop: 
+1. Update all the code (some functions you already have are now updated, and some are completely new). You may want to keep your old version of SCRIPT_eeglab_analysis (and maybe other functions) if you made changes.
+2. See last week's homework.
+3. Optional: Install Fieldtrip (will use more next week).
+
+**Content** of this workshop:
+1. Revision of last week's workshop
+2. Questions and problems arising from the preparation steps above, including homework activities.
+3. Preprocessing steps for EEG data (see new function: eeglab_preprocess.m)
+
+**Homework**: 
+1. Beginners: Practice preprocessing using the EEGLAB GUI
+2. Advanced users: Test out the batch script for preprocessing on your own data.
+3. Revisit materials from last week's homework (hopefully will make more sense now!): Chapters 1 to 5 of the online tutorial at https://sccn.ucsd.edu/wiki/I.Single_subject_data_processing_tutorial.
+
 # WORKSHOP 3 (2nd Mar 2018)
 
 # WORKSHOP 4 (9th Mar 2018)
