@@ -75,7 +75,8 @@ Further information will appear here as the workshops progress:
 2. Questions and problems arising from the preprocessing, including homework activities.
 3. Artefact rejection using EEGLAB and Fieldtrip
 4. Artefact correction using ICA and SASICA.
-5. Data visualisation with EEGLAB.
+5. Frequency analysis with EEGLAB and Fieldtrip
+6. Data visualisation with EEGLAB.
 
 **Homework**: 
 1. Practice steps from this workshop.
