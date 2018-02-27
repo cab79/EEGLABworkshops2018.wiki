@@ -66,4 +66,20 @@ Further information will appear here as the workshops progress:
 
 # WORKSHOP 3 (2nd Mar 2018)
 
+**Preparation** for this workshop: 
+1. Install Fieldtrip and SASICA (links at top of this page)
+2. See last week's homework.
+
+**Content** of this workshop:
+1. Revision of last week's workshop
+2. Questions and problems arising from the preprocessing, including homework activities.
+3. Artefact rejection using EEGLAB and Fieldtrip
+4. Artefact correction using ICA and SASICA.
+5. Data visualisation with EEGLAB.
+
+**Homework**: 
+1. Practice steps from this workshop.
+2. Read about data exporting 
+3. Read about statistics using EEGLAB, Fieldtrip and SPM.
+
 # WORKSHOP 4 (9th Mar 2018)
