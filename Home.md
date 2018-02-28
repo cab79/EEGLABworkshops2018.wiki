@@ -69,6 +69,7 @@ Further information will appear here as the workshops progress:
 **Preparation** for this workshop: 
 1. Install Fieldtrip and SASICA (links at top of this page)
 2. See last week's homework.
+3. Have a look at SASICA: http://linkinghub.elsevier.com/retrieve/pii/S0165-0270(15)00092-8
 
 **Content** of this workshop:
 1. Revision of last week's workshop
