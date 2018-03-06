@@ -85,3 +85,13 @@ Further information will appear here as the workshops progress:
 3. Read about statistics using EEGLAB, Fieldtrip and SPM.
 
 # WORKSHOP 4 (9th Mar 2018)
+
+**Preparation** for this workshop: See last week's homework.
+
+**Content** of this workshop:
+1. Revision of last week's workshop
+2. Questions and problems regarding artefact removal/correction.
+3. Frequency analysis with EEGLAB and Fieldtrip
+4. Exporting to Fieldtrip and SPM
+
+**Homework**: Enjoy!
