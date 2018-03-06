@@ -91,7 +91,8 @@ Further information will appear here as the workshops progress:
 **Content** of this workshop:
 1. Revision of last week's workshop
 2. Questions and problems regarding artefact removal/correction.
-3. Frequency analysis with EEGLAB and Fieldtrip
-4. Exporting to Fieldtrip and SPM
+3. Code updates, e.g. new folders for each analysis step
+4. Frequency analysis with EEGLAB and Fieldtrip
+5. Exporting to Fieldtrip and SPM
 
 **Homework**: Enjoy!
