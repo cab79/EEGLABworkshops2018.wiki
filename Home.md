@@ -96,5 +96,5 @@ Further information will appear here as the workshops progress:
 5. Exporting to Fieldtrip and SPM
 
 **Homework**: 
-1. Watch: http://www.fieldtriptoolbox.org/tutorial/timefrequencyanalysis#introduction
+1. Watch: http://www.fieldtriptoolbox.org/tutorial/timefrequencyanalysis#introduction, or explained by a different person at https://www.youtube.com/watch?v=QLvsa1r1Voc
 2. Enjoy!
