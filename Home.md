@@ -95,4 +95,6 @@ Further information will appear here as the workshops progress:
 4. Frequency analysis with EEGLAB and Fieldtrip
 5. Exporting to Fieldtrip and SPM
 
-**Homework**: Enjoy!
+**Homework**: 
+1. Watch: http://www.fieldtriptoolbox.org/tutorial/timefrequencyanalysis#introduction
+2. Enjoy!
