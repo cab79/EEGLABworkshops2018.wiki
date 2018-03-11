@@ -98,3 +98,15 @@ Further information will appear here as the workshops progress:
 **Homework**: 
 1. Watch: http://www.fieldtriptoolbox.org/tutorial/timefrequencyanalysis#introduction, or for a more detailed explanation of the same presentation see https://www.youtube.com/watch?v=QLvsa1r1Voc
 2. Enjoy!
+
+# DEBUGGING THE CODE
+If (when!) the code produces errors and you can't diagnose it, I can help if you follow these instructions:
+1. re-run the code adding (to the top line of the function which produces the error, below the line that says "function"), the following: "dbstop if error". This will stop the code running at a break-point when the code produces an error. This allows the cause of the error to be identified.
+2. To identify the cause of the error, find out the values of each variable in the line that crashed. Or, you may need to find variables from a previous line. Here is an example from the function getfilelist: a common error is on this line (last line):
+
+                    file = dir(fullfile(S.filepath,genname));
+                    if length(file)~=1
+                        error('File names are not uniquely specified')
+
+To diagnose this you need to get the value of the variable "file" (e.g. by just typing "file" into Matlab once it is stopped at the break-point). But "file" might be empty because of problems with the values of "S.filepath" and "genname", so you will also need to get the values of those variables. 
+3. Hopefully, the cause of the problem will be obvious at this point. But if not, you can send all the above information to me (i.e. send me the error that came up, which function and line of the function it crashed at, and the values of all relevant variables). There is a reasonable chance I can diagnose the problem remotely that way; otherwise I would not have enough information to know the cause of the error.
